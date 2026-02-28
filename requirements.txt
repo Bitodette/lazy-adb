@@ -1,0 +1,2 @@
+pyfiglet==1.0.4
+simple-term-menu==1.6.6
