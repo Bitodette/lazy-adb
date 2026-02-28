@@ -19,7 +19,7 @@ git clone https://github.com/Bitodette/lazy-adb.git
 cd lazy-adb
 
 # Install requirements
-pip install simple-term-menu pyfiglet
+pip install -r requirements.txt
 ```
 
 ## Usage
